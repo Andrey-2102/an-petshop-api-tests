@@ -7,15 +7,16 @@ ORDER_SCHEMA = {
         "shipDate": {"type": "string"},
         "status": {
             "type": "string",
-            "enum": ["placed", "approved", "delivered"],
+            "enum": ["placed", "approved", "delivered"]
         },
         "complete": {"type": "boolean"},
     },
     "required": ["id", "petId", "quantity", "status", "complete"],
-    "additionalProperties": False,
+    "additionalProperties": False
 }
+
 
 INVENTORY_SCHEMA = {
     "type": "object",
-    "additionalProperties": {"type": "integer"},
+    "additionalProperties": {"type": "integer"}
 }
